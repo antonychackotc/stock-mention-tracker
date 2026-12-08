@@ -7983,7 +7983,103 @@
       "source_region": "US",
       "mentioned_at": "2026-11-24T11:30:56+00:00",
       "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365942",
+      "ticker": "NVDA",
+      "stance": "bearish",
+      "reasoning": "Implicated in a scandal for helping Chinese entities bypass chip export restrictions.",
+      "text_excerpt": "10 Tuesday AM Reads\nMy Two-for-Tuesday morning reads:\n•Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed: Fed chairman, who will oversee his fifth policy meeting this week, faces skepticism from other officials over his strategy of saying less.  Other Fed officials are skeptica",
+      "source_url": "https://ritholtz.com/2026/12/10-tuesday-am-reads-502/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-08T11:30:58+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365942",
+      "ticker": "MSTR",
+      "stance": "bearish",
+      "reasoning": "Stock price collapsed eighty-eight percent following an ambitious capital raising plan.",
+      "text_excerpt": "10 Tuesday AM Reads\nMy Two-for-Tuesday morning reads:\n•Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed: Fed chairman, who will oversee his fifth policy meeting this week, faces skepticism from other officials over his strategy of saying less.  Other Fed officials are skeptica",
+      "source_url": "https://ritholtz.com/2026/12/10-tuesday-am-reads-502/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-08T11:30:58+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365942",
+      "ticker": "COMP",
+      "stance": "neutral",
+      "reasoning": "",
+      "text_excerpt": "10 Tuesday AM Reads\nMy Two-for-Tuesday morning reads:\n•Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed: Fed chairman, who will oversee his fifth policy meeting this week, faces skepticism from other officials over his strategy of saying less.  Other Fed officials are skeptica",
+      "source_url": "https://ritholtz.com/2026/12/10-tuesday-am-reads-502/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-08T11:30:58+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365942",
+      "ticker": "HOOD",
+      "stance": "neutral",
+      "reasoning": "",
+      "text_excerpt": "10 Tuesday AM Reads\nMy Two-for-Tuesday morning reads:\n•Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed: Fed chairman, who will oversee his fifth policy meeting this week, faces skepticism from other officials over his strategy of saying less.  Other Fed officials are skeptica",
+      "source_url": "https://ritholtz.com/2026/12/10-tuesday-am-reads-502/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-08T11:30:58+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365942",
+      "ticker": "GS",
+      "stance": "neutral",
+      "reasoning": "",
+      "text_excerpt": "10 Tuesday AM Reads\nMy Two-for-Tuesday morning reads:\n•Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed: Fed chairman, who will oversee his fifth policy meeting this week, faces skepticism from other officials over his strategy of saying less.  Other Fed officials are skeptica",
+      "source_url": "https://ritholtz.com/2026/12/10-tuesday-am-reads-502/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-08T11:30:58+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365984",
+      "ticker": "DB",
+      "stance": "bearish",
+      "reasoning": "Implicated in suspicious financial transactions and accidental data leaks",
+      "text_excerpt": "10 Sunday Reads\nAvert your eyes! MySunday morninglook at incompetence, corruption, and policy failures:\n•30 Under 30 Hall Of Shame: Meet the Dirty 30 – the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft. (Forbes)\n•The Mar-a-Lago Profiteers: In a climate o",
+      "source_url": "https://ritholtz.com/2026/12/10-sunday-reads-258/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-06T11:30:40+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365984",
+      "ticker": "NVDA",
+      "stance": "neutral",
+      "reasoning": "",
+      "text_excerpt": "10 Sunday Reads\nAvert your eyes! MySunday morninglook at incompetence, corruption, and policy failures:\n•30 Under 30 Hall Of Shame: Meet the Dirty 30 – the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft. (Forbes)\n•The Mar-a-Lago Profiteers: In a climate o",
+      "source_url": "https://ritholtz.com/2026/12/10-sunday-reads-258/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-06T11:30:40+00:00",
+      "type": "post"
+    },
+    {
+      "source_id": "https://ritholtz.com/?p=365984",
+      "ticker": "HOOD",
+      "stance": "neutral",
+      "reasoning": "",
+      "text_excerpt": "10 Sunday Reads\nAvert your eyes! MySunday morninglook at incompetence, corruption, and policy failures:\n•30 Under 30 Hall Of Shame: Meet the Dirty 30 – the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft. (Forbes)\n•The Mar-a-Lago Profiteers: In a climate o",
+      "source_url": "https://ritholtz.com/2026/12/10-sunday-reads-258/",
+      "source_name": "The Big Picture (Barry Ritholtz)",
+      "source_region": "US",
+      "mentioned_at": "2026-12-06T11:30:40+00:00",
+      "type": "post"
     }
   ],
-  "last_updated": "2026-12-08T07:34:54.166932+00:00"
+  "last_updated": "2026-12-08T20:18:36.264464+00:00"
 }
