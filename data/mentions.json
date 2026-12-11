@@ -8319,7 +8319,19 @@
       "source_region": "US",
       "mentioned_at": "2026-12-05T17:00:02+00:00",
       "type": "post"
+    },
+    {
+      "source_id": "https://smallcaps.co.za/?p=665",
+      "ticker": "MORN",
+      "stance": "neutral",
+      "reasoning": "",
+      "text_excerpt": "Rules of Thumb for Investors\nYou can spend all your time readingaboutmarket crashes and corporate implosions and still be a deer in the headlights when one happens to you.Experiencematters in markets—not just academic theory—as what is missed by all the world’s dry, backward-looking, hypothetical analyses is",
+      "source_url": "https://smallcaps.co.za/2026/12/rules-of-thumb-for-investors/",
+      "source_name": "SmallCaps.co.za",
+      "source_region": "Africa",
+      "mentioned_at": "2026-12-10T14:41:52+00:00",
+      "type": "post"
     }
   ],
-  "last_updated": "2026-12-10T09:24:37.441771+00:00"
+  "last_updated": "2026-12-11T03:19:43.219922+00:00"
 }
